@@ -1,0 +1,146 @@
+/* ============================================================================
+ * Hexus core stylesheet
+ * ----------------------------------------------------------------------------
+ * Consumed by the workbench (through `src/styles/nexus.css`) and shipped with
+ * the library build as `hexus.css`. Every dynamic colour is published by
+ * `themeToCssVariables()` as a CSS custom property, so this file stays static.
+ * ========================================================================== */
+
+.nexus-root {
+  --nexus-scale: 1.05;
+  --nexus-radius-scale: 0.55;
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: calc(12px * var(--nexus-scale));
+  font-weight: 400;
+  line-height: 1.38;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Sharper enterprise corner radii (-45% rounding across panels, windows,
+   inputs, buttons & tabs). */
+.nexus-root .rounded-lg {
+  border-radius: calc(8px * var(--nexus-radius-scale)) !important;
+}
+.nexus-root .rounded-md {
+  border-radius: calc(6px * var(--nexus-radius-scale)) !important;
+}
+.nexus-root .rounded {
+  border-radius: calc(4px * var(--nexus-radius-scale)) !important;
+}
+.nexus-root .rounded-t-md {
+  border-top-left-radius: calc(6px * var(--nexus-radius-scale)) !important;
+  border-top-right-radius: calc(6px * var(--nexus-radius-scale)) !important;
+}
+.nexus-root .rounded-t {
+  border-top-left-radius: calc(4px * var(--nexus-radius-scale)) !important;
+  border-top-right-radius: calc(4px * var(--nexus-radius-scale)) !important;
+}
+
+.nexus-root .font-mono {
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 400;
+}
+
+/* Proportional typography scaling across every UI element. */
+.nexus-root .text-\[11\.5px\] {
+  font-size: calc(11.5px * var(--nexus-scale)) !important;
+}
+.nexus-root .text-\[11px\] {
+  font-size: calc(11px * var(--nexus-scale)) !important;
+}
+.nexus-root .text-\[10\.5px\] {
+  font-size: calc(10.5px * var(--nexus-scale)) !important;
+}
+.nexus-root .text-\[10px\] {
+  font-size: calc(10px * var(--nexus-scale)) !important;
+}
+.nexus-root .text-\[9\.5px\] {
+  font-size: calc(9.5px * var(--nexus-scale)) !important;
+}
+.nexus-root .text-\[9px\] {
+  font-size: calc(9px * var(--nexus-scale)) !important;
+}
+.nexus-root .text-\[8\.5px\] {
+  font-size: calc(8.5px * var(--nexus-scale)) !important;
+}
+.nexus-root .text-\[8px\] {
+  font-size: calc(8px * var(--nexus-scale)) !important;
+}
+
+/* Deliberately softened weights for crisp, dense enterprise typography. */
+.nexus-root .font-extrabold,
+.nexus-root .font-bold,
+.nexus-root .font-semibold {
+  font-weight: 500 !important;
+}
+.nexus-root .font-medium {
+  font-weight: 400 !important;
+}
+.nexus-root .font-normal {
+  font-weight: 300 !important;
+}
+
+/* Tailwind v4 leaves button cursors to the browser; keep the desktop feel. */
+.nexus-root button:not(:disabled),
+.nexus-root [role='button']:not([aria-disabled='true']) {
+  cursor: pointer;
+}
+
+/* Keyboard focus ring for tree rows (mouse clicks stay quiet). */
+.nexus-tree-row {
+  outline: none;
+}
+.nexus-tree-row:focus-visible {
+  outline: 1px solid var(--nexus-accent-border, rgba(59, 130, 246, 0.45));
+  outline-offset: -1px;
+}
+
+.nexus-date-trigger:focus-visible {
+  outline: 1px solid var(--nexus-accent-border, rgba(59, 130, 246, 0.45));
+  outline-offset: 1px;
+}
+
+/* Keep native time/date picker indicators legible on dark surfaces. */
+.nexus-time-input {
+  color-scheme: inherit;
+}
+.nexus-time-input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 120ms ease;
+}
+.nexus-time-input::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Slim, theme-aware scrollbars. */
+.nexus-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--nexus-scroll-thumb, #2b3e5e)
+    var(--nexus-scroll-track, #0d1526);
+}
+.nexus-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.nexus-scroll::-webkit-scrollbar-track {
+  background: var(--nexus-scroll-track, #0d1526);
+  border-radius: 999px;
+}
+.nexus-scroll::-webkit-scrollbar-thumb {
+  background: var(--nexus-scroll-thumb, #2b3e5e);
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background-clip: content-box;
+}
+.nexus-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--nexus-scroll-thumb-hover, #3b5580);
+}
