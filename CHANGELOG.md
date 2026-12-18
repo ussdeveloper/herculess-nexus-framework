@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+> Project status: **work in progress** — the framework and demo are under active
+> development and APIs may change.
+
 ### Changed
 
 - Rebuilt the demo page as a five-region border layout: **North** (title, menu,

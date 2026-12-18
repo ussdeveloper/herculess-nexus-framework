@@ -1,5 +1,12 @@
 # Hercules Hexus Framework
 
+[![Status: in progress](https://img.shields.io/badge/status-in%20progress-orange.svg)](https://github.com/ussdeveloper/herculess-nexus-framework)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+> **Project status: work in progress.** The framework and the demo workbench are
+> under active development. APIs, layout details and documentation may change
+> between releases.
+
 **Hercules Hexus** is an ExtJS-style UI framework for React: adaptive slots,
 recursive panel docking, floating windows, a polished theme engine and a set of
 enterprise widgets. This repository contains both the framework library and a
